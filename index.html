@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>愛校服務轉盤 🏫 可愛校園小志工任務抽籤</title>
+  <meta name="description" content="超可愛校園風愛校服務轉盤！讓柴柴風紀股長、兔兔衛生股長陪同學們開心抽出今天的愛校服務與打掃小任務！" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 背景漂浮可愛校園裝飾 -->
+  <div class="floating-deco deco-1" aria-hidden="true">🧹</div>
+  <div class="floating-deco deco-2" aria-hidden="true">🌱</div>
+  <div class="floating-deco deco-3" aria-hidden="true">📚</div>
+  <div class="floating-deco deco-4" aria-hidden="true">⭐</div>
+
+  <header class="app-header">
+    <div class="header-illust-wrap">
+      <!-- 左側卡通角色 1：戴著值日生臂章、拿著小掃把的「柴柴風紀股長」 -->
+      <div class="char-header-card" title="點我聽柴柴風紀股長說話！">
+        <svg class="mascot-svg mascot-left" viewBox="0 0 135 148" width="98" height="108" aria-hidden="true">
+          <!-- 柴犬三角耳 -->
+          <polygon points="26,52 18,16 48,34" fill="#F4A261" stroke="#3D405B" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="28,46 23,24 43,36" fill="#FFE5D9"/>
+          <polygon points="104,52 112,16 82,34" fill="#F4A261" stroke="#3D405B" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="102,46 107,24 87,36" fill="#FFE5D9"/>
+          <!-- 學生小黃帽 -->
+          <path d="M36 38 A30 22 0 0 1 94 38 Z" fill="#FFD166" stroke="#3D405B" stroke-width="4" stroke-linejoin="round"/>
+          <ellipse cx="65" cy="38" rx="34" ry="6" fill="#FFD166" stroke="#3D405B" stroke-width="3.5"/>
+          <!-- 身體與水手領制服 -->
+          <ellipse cx="65" cy="112" rx="33" ry="25" fill="#FFFFFF" stroke="#3D405B" stroke-width="4"/>
+          <path d="M46 92 L65 110 L84 92" fill="#4EA8DE" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M60 108 L65 124 L70 108 Z" fill="#FF5D8F" stroke="#3D405B" stroke-width="2.5"/>
+          <!-- 圓臉 -->
+          <ellipse cx="65" cy="70" rx="37" ry="30" fill="#F4A261" stroke="#3D405B" stroke-width="4"/>
+          <path d="M32 76 Q48 62 65 72 Q82 62 98 76 A34 24 0 0 1 32 76 Z" fill="#FFFDF9"/>
+          <!-- 白眉毛與閃亮大眼 -->
+          <ellipse cx="50" cy="55" rx="5" ry="2.8" fill="#FFFDF9"/>
+          <ellipse cx="80" cy="55" rx="5" ry="2.8" fill="#FFFDF9"/>
+          <circle cx="49" cy="65" r="5" fill="#3D405B"/>
+          <circle cx="81" cy="65" r="5" fill="#3D405B"/>
+          <circle cx="47.5" cy="63.2" r="2" fill="#FFF"/>
+          <circle cx="79.5" cy="63.2" r="2" fill="#FFF"/>
+          <ellipse cx="38" cy="73" rx="6" ry="3.2" fill="#FF758F" opacity="0.65"/>
+          <ellipse cx="92" cy="73" rx="6" ry="3.2" fill="#FF758F" opacity="0.65"/>
+          <!-- 鼻子與元氣笑容 -->
+          <ellipse cx="65" cy="71" rx="4.5" ry="3" fill="#3D405B"/>
+          <path d="M58 77 Q65 85 72 77" stroke="#3D405B" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- 手拿可愛小掃把 -->
+          <g transform="translate(96, 68) rotate(14)">
+            <line x1="10" y1="0" x2="10" y2="45" stroke="#BC6C25" stroke-width="5" stroke-linecap="round"/>
+            <path d="M0 42 L20 42 L24 60 L-4 60 Z" fill="#FFD166" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/>
+            <line x1="2" y1="48" x2="18" y2="48" stroke="#FF5D8F" stroke-width="3"/>
+          </g>
+        </svg>
+        <span class="char-name-tag">🐶 柴柴風紀股長</span>
+      </div>
+
+      <div class="title-group">
+        <div class="logo-badge">🏫 校園榮譽小志工抽籤站 ⭐</div>
+        <h1>愛校服務轉盤</h1>
+        <p class="subtitle">動動手守護校園環境，讓可愛動物股長幫你抽出今天的服務任務！</p>
+      </div>
+
+      <!-- 右側卡通角色 2：拿著愛心噴霧與抹布的「兔兔衛生股長」 -->
+      <div class="char-header-card" title="點我聽兔兔衛生股長說話！">
+        <svg class="mascot-svg mascot-right" viewBox="0 0 135 148" width="98" height="108" aria-hidden="true">
+          <!-- 長兔耳 -->
+          <ellipse cx="40" cy="32" rx="12" ry="27" transform="rotate(-12 40 32)" fill="#FFF0F5" stroke="#3D405B" stroke-width="4"/>
+          <ellipse cx="40" cy="33" rx="6.5" ry="17" transform="rotate(-12 40 33)" fill="#FFB3C6"/>
+          <ellipse cx="90" cy="32" rx="12" ry="27" transform="rotate(14 90 32)" fill="#FFF0F5" stroke="#3D405B" stroke-width="4"/>
+          <ellipse cx="90" cy="33" rx="6.5" ry="17" transform="rotate(14 90 33)" fill="#FFB3C6"/>
+          <!-- 衛生股長小綠帽與十字徽章 -->
+          <path d="M44 46 A22 15 0 0 1 86 46 Z" fill="#80ED99" stroke="#3D405B" stroke-width="3.5"/>
+          <!-- 身體與粉色小圍裙 -->
+          <ellipse cx="65" cy="112" rx="33" ry="25" fill="#FFAFCC" stroke="#3D405B" stroke-width="4"/>
+          <rect x="49" y="102" width="32" height="22" rx="6" fill="#FFF" stroke="#3D405B" stroke-width="3"/>
+          <!-- 兔臉 -->
+          <ellipse cx="65" cy="73" rx="37" ry="30" fill="#FFF0F5" stroke="#3D405B" stroke-width="4"/>
+          <!-- 笑彎彎眼睛 -->
+          <circle cx="49" cy="71" r="5" fill="#3D405B"/>
+          <circle cx="81" cy="71" r="5" fill="#3D405B"/>
+          <circle cx="47.2" cy="69" r="2" fill="#FFF"/>
+          <circle cx="79.2" cy="69" r="2" fill="#FFF"/>
+          <ellipse cx="38" cy="78" rx="6" ry="3.5" fill="#FF758F" opacity="0.7"/>
+          <ellipse cx="92" cy="78" rx="6" ry="3.5" fill="#FF758F" opacity="0.7"/>
+          <ellipse cx="65" cy="76" rx="3.2" ry="2.2" fill="#FF758F"/>
+          <path d="M59 81 Q62 85 65 79 Q68 85 71 81" stroke="#3D405B" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+          <!-- 閃亮星星 -->
+          <path d="M20 62 L24 70 L32 72 L25 77 L27 85 L20 80 L13 85 L15 77 L8 72 L16 70 Z" fill="#FFD166" stroke="#3D405B" stroke-width="2.2"/>
+        </svg>
+        <span class="char-name-tag">🐰 兔兔衛生股長</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+    <!-- 左側 / 上方：可愛轉盤區 -->
+    <section class="wheel-section">
+      <!-- 轉盤上方趴著應援的校園動物夥伴 -->
+      <div class="wheel-cheer-bar" id="cheerSquad">
+        <!-- 角色 3：喵喵圖書志工 -->
+        <div class="cheer-char" id="charCat" title="點我聽喵喵圖書志工說話！">
+          <svg viewBox="0 0 90 80" width="64" height="58">
+            <polygon points="18,38 22,12 40,28" fill="#FFF8F0" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/>
+            <polygon points="22,33 24,18 35,28" fill="#FFA69E"/>
+            <polygon points="72,38 68,12 50,28" fill="#F4A261" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/>
+            <ellipse cx="45" cy="46" rx="28" ry="23" fill="#FFF8F0" stroke="#3D405B" stroke-width="3.5"/>
+            <!-- 可愛圓框小眼鏡 -->
+            <circle cx="34" cy="46" r="8" fill="none" stroke="#FF5D8F" stroke-width="2.8"/>
+            <circle cx="56" cy="46" r="8" fill="none" stroke="#FF5D8F" stroke-width="2.8"/>
+            <line x1="42" y1="46" x2="48" y2="46" stroke="#FF5D8F" stroke-width="2.8"/>
+            <circle cx="34" cy="46" r="3.8" fill="#3D405B"/>
+            <circle cx="56" cy="46" r="3.8" fill="#3D405B"/>
+            <circle cx="32.8" cy="44.5" r="1.4" fill="#FFF"/>
+            <circle cx="54.8" cy="44.5" r="1.4" fill="#FFF"/>
+            <path d="M40 53 Q42.5 57 45 53 Q47.5 57 50 53" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="28" cy="68" rx="8" ry="5.5" fill="#FFF8F0" stroke="#3D405B" stroke-width="3"/>
+            <ellipse cx="62" cy="68" rx="8" ry="5.5" fill="#FFF8F0" stroke="#3D405B" stroke-width="3"/>
+          </svg>
+        </div>
+
+        <!-- 卡通角色對話氣泡 -->
+        <div id="statusBubble" class="status-bubble">
+          🐶 柴柴股長：「同學好！點擊 GO 轉動轉盤，看看今天負責哪一項愛校服務吧！」
+        </div>
+
+        <!-- 角色 4：小雞環保小尖兵 -->
+        <div class="cheer-char" id="charChick" title="點我聽小雞環保小尖兵說話！">
+          <svg viewBox="0 0 90 80" width="62" height="56">
+            <!-- 頭頂小綠芽 -->
+            <path d="M45 22 L45 10" stroke="#3D405B" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="39" cy="10" rx="6" ry="3.5" transform="rotate(-20 39 10)" fill="#80ED99" stroke="#3D405B" stroke-width="2.2"/>
+            <ellipse cx="51" cy="10" rx="6" ry="3.5" transform="rotate(20 51 10)" fill="#80ED99" stroke="#3D405B" stroke-width="2.2"/>
+            <ellipse cx="45" cy="47" rx="26" ry="23" fill="#FFE066" stroke="#3D405B" stroke-width="3.5"/>
+            <circle cx="35" cy="44" r="4" fill="#3D405B"/>
+            <circle cx="55" cy="44" r="4" fill="#3D405B"/>
+            <circle cx="33.8" cy="42.5" r="1.5" fill="#FFF"/>
+            <circle cx="53.8" cy="42.5" r="1.5" fill="#FFF"/>
+            <polygon points="45,44 40,50 45,53 50,50" fill="#FF9F1C" stroke="#3D405B" stroke-width="2.2" stroke-linejoin="round"/>
+            <ellipse cx="27" cy="49" rx="4.5" ry="2.5" fill="#FF758F" opacity="0.7"/>
+            <ellipse cx="63" cy="49" rx="4.5" ry="2.5" fill="#FF758F" opacity="0.7"/>
+            <ellipse cx="18" cy="50" rx="6" ry="10" transform="rotate(25 18 50)" fill="#FFE066" stroke="#3D405B" stroke-width="3"/>
+            <ellipse cx="72" cy="50" rx="6" ry="10" transform="rotate(-25 72 50)" fill="#FFE066" stroke="#3D405B" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="wheel-stage">
+        <!-- 卡通星星徽章指針 -->
+        <div class="wheel-pointer" id="wheelPointer" aria-hidden="true">
+          <svg viewBox="0 0 64 72" width="58" height="66">
+            <path d="M32 66 L10 26 A22 22 0 1 1 54 26 Z" fill="#4EA8DE" stroke="#3D405B" stroke-width="5" stroke-linejoin="round"/>
+            <circle cx="32" cy="24" r="10" fill="#FFD166" stroke="#3D405B" stroke-width="4"/>
+            <circle cx="26" cy="18" r="3" fill="#FFF" opacity="0.85"/>
+          </svg>
+        </div>
+
+        <div class="wheel-wrapper">
+          <canvas id="wheelCanvas" width="640" height="640"></canvas>
+          <!-- 中心按鈕 -->
+          <button id="spinBtn" class="spin-center-btn" aria-label="開始抽籤">
+            <span class="btn-icon">🏫</span>
+            <span class="btn-label">GO!</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+        <button id="bigSpinBtn" class="primary-btn">
+          🎲 叮咚！抽出今天的愛校服務任務
+        </button>
+        <button id="soundToggleBtn" class="icon-btn" title="切換可愛音效" aria-label="切換可愛音效">
+          🔊 可愛音效：開
+        </button>
+      </div>
+    </section>
+
+    <!-- 右側 / 下方：任務貼紙管理與紀錄區 -->
+    <section class="control-section">
+      <!-- 愛校服務任務貼紙簿 -->
+      <div class="card card-with-peeker">
+        <!-- 右上角探頭出來的角色 5：熊熊園藝小隊長 -->
+        <div class="peeking-bear" id="charBear" title="點我聽熊熊園藝小隊長說話！">
+          <svg viewBox="0 0 100 72" width="76" height="55" aria-hidden="true">
+            <circle cx="24" cy="24" r="11" fill="#D4A373" stroke="#3D405B" stroke-width="3.2"/>
+            <circle cx="24" cy="24" r="5.5" fill="#FAEDCD"/>
+            <circle cx="76" cy="24" r="11" fill="#D4A373" stroke="#3D405B" stroke-width="3.2"/>
+            <circle cx="76" cy="24" r="5.5" fill="#FAEDCD"/>
+            <ellipse cx="50" cy="44" rx="30" ry="23" fill="#D4A373" stroke="#3D405B" stroke-width="3.5"/>
+            <ellipse cx="50" cy="50" rx="11" ry="8.5" fill="#FAEDCD"/>
+            <circle cx="38" cy="41" r="3.8" fill="#3D405B"/>
+            <circle cx="62" cy="41" r="3.8" fill="#3D405B"/>
+            <ellipse cx="50" cy="47" rx="4" ry="2.8" fill="#3D405B"/>
+            <path d="M45 52 Q50 56 55 52" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="26" cy="64" rx="8" ry="5" fill="#D4A373" stroke="#3D405B" stroke-width="3"/>
+            <ellipse cx="74" cy="64" rx="8" ry="5" fill="#D4A373" stroke="#3D405B" stroke-width="3"/>
+          </svg>
+        </div>
+
+        <div class="card-header">
+          <h2>📋 愛校服務任務貼紙簿 (<span id="activeCount">0</span> 項啟用中)</h2>
+          <div class="preset-actions">
+            <button id="selectAllBtn" class="text-btn">全部任務</button>
+            <button id="selectClassroomBtn" class="text-btn">🏠 教室內任務</button>
+            <button id="selectCampusBtn" class="text-btn">🌳 校園公共區</button>
+            <button id="shuffleBtn" class="text-btn">🔀 洗牌順序</button>
+            <button id="resetDefaultBtn" class="text-btn">🔄 還原預設</button>
+          </div>
+        </div>
+
+        <p class="card-tip">💡 老師或同學可點擊下方任務貼紙「啟用 / 暫停」該項目，也能自行新增班級或處室專屬的服務項目！</p>
+
+        <!-- 新增自訂愛校服務任務 -->
+        <form id="addTaskForm" class="add-form">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="➕ 輸入新服務項目（如：健康中心幫忙、科任教室整理）"
+            maxlength="20"
+          />
+          <input
+            type="text"
+            id="detailInput"
+            placeholder="⭐ 執行重點（選填，如：將桌椅排整齊並擦拭）"
+            maxlength="32"
+          />
+          <button type="submit" class="secondary-btn">新增任務！</button>
+        </form>
+
+        <!-- 任務貼紙列表 -->
+        <div id="taskList" class="brand-list"></div>
+      </div>
+
+      <!-- 分享與抽籤紀錄 -->
+      <div class="card">
+        <div class="card-header">
+          <h2>🏅 今日抽籤榮譽榜 & 公開分享</h2>
+          <button id="shareWheelBtn" class="outline-btn">🔗 複製此轉盤公開連結</button>
+        </div>
+        <div id="historyList" class="history-list">
+          <p class="empty-hint">✨ 還沒有抽籤紀錄喔～快按左邊的按鈕抽出第一位愛校小志工吧！</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 中獎可愛卡通全員歡呼彈窗 -->
+  <div id="resultModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="closeModalBtn" class="modal-close" aria-label="關閉">✕</button>
+
+      <!-- 彈窗頂部：柴柴風紀＋榮譽星星＋兔兔衛生股長歡呼插畫 -->
+      <div class="winner-illust" aria-hidden="true">
+        <svg viewBox="0 0 260 115" width="230" height="102">
+          <!-- 左邊歡呼粉紅兔兔衛生股長 -->
+          <g transform="translate(15, 16)">
+            <ellipse cx="22" cy="18" rx="6" ry="15" transform="rotate(-12 22 18)" fill="#FFF0F5" stroke="#3D405B" stroke-width="3"/>
+            <ellipse cx="44" cy="18" rx="6" ry="15" transform="rotate(12 44 18)" fill="#FFF0F5" stroke="#3D405B" stroke-width="3"/>
+            <ellipse cx="33" cy="48" rx="22" ry="19" fill="#FFF0F5" stroke="#3D405B" stroke-width="3"/>
+            <path d="M23 45 Q26 40 29 45" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M37 45 Q40 40 43 45" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="19" cy="50" rx="4" ry="2" fill="#FF758F"/>
+            <ellipse cx="47" cy="50" rx="4" ry="2" fill="#FF758F"/>
+            <path d="M29 50 Q33 56 37 50 Z" fill="#FF758F" stroke="#3D405B" stroke-width="2"/>
+            <ellipse cx="10" cy="42" rx="7" ry="4.5" transform="rotate(-40 10 42)" fill="#FFF0F5" stroke="#3D405B" stroke-width="2.8"/>
+            <ellipse cx="56" cy="42" rx="7" ry="4.5" transform="rotate(40 56 42)" fill="#FFF0F5" stroke="#3D405B" stroke-width="2.8"/>
+          </g>
+
+          <!-- 中央榮譽金星獎章 -->
+          <g transform="translate(95, 12)">
+            <circle cx="35" cy="48" r="32" fill="#FFD166" stroke="#3D405B" stroke-width="4"/>
+            <circle cx="35" cy="48" r="25" fill="#FFF3B0" stroke="#3D405B" stroke-width="2.5" stroke-dasharray="5 3"/>
+            <path d="M35 28 L41 40 L54 42 L44 51 L47 64 L35 58 L23 64 L26 51 L16 42 L29 40 Z" fill="#FF9F1C" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+
+          <!-- 右邊歡呼柴柴風紀股長 -->
+          <g transform="translate(175, 22)">
+            <polygon points="14,28 10,8 28,18" fill="#F4A261" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/>
+            <polygon points="56,28 60,8 42,18" fill="#F4A261" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/>
+            <ellipse cx="35" cy="40" rx="23" ry="19" fill="#F4A261" stroke="#3D405B" stroke-width="3"/>
+            <path d="M15 44 Q26 35 35 42 Q44 35 55 44 A20 15 0 0 1 15 44 Z" fill="#FFF8F0"/>
+            <path d="M24 36 Q27 31 30 36" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M40 36 Q43 31 46 36" stroke="#3D405B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="35" cy="41" rx="3" ry="2" fill="#3D405B"/>
+            <path d="M31 46 Q35 53 39 46 Z" fill="#FF758F" stroke="#3D405B" stroke-width="2"/>
+            <ellipse cx="10" cy="36" rx="7" ry="4.5" transform="rotate(-40 10 36)" fill="#FFF8F0" stroke="#3D405B" stroke-width="2.8"/>
+            <ellipse cx="60" cy="36" rx="7" ry="4.5" transform="rotate(40 60 36)" fill="#FFF8F0" stroke="#3D405B" stroke-width="2.8"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="modal-tag">🎉 叮咚叮咚！今日愛校服務任務出爐～</div>
+      <h2 id="winnerName" class="winner-name">擦拭黑板與板溝</h2>
+      <p id="winnerRecommend" class="winner-recommend">✨ 執行重點：將黑板擦乾淨、清理板溝粉筆灰並排好板擦</p>
+
+      <div class="ice-sugar-box">
+        <div class="ice-sugar-header">
+          <span>⏱️ 建議執行時段 & 認證獎勵：</span>
+          <button id="rerollBonusBtn" class="mini-btn">🎲 換一組時段</button>
+        </div>
+        <div id="bonusResult" class="ice-sugar-badges">
+          <span class="badge time-badge">🕒 午休時段 15 分鐘</span>
+          <span class="badge reward-badge">⭐ 愛校認證蓋章 1 次</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="copyRecordBtn" class="action-btn invite-btn">
+          📋 複製愛校服務任務簽到單文字
+        </button>
+        <button id="spinAgainBtn" class="action-btn retry-btn">
+          🔄 幫下一位同學再抽一次！
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 繽紛紙花特效畫布 -->
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+  <!-- 提示訊息 Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <footer class="app-footer">
+    <p>🏫 愛校服務轉盤 ｜ 可愛校園動物應援版 ・ 支援班級大螢幕、平板與手機直接抽籤</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
