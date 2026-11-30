@@ -196,6 +196,42 @@ function playCuteFanfare() {
   });
 }
 
+// 4. 抽出任務時的「恭喜妳！」可愛語音播報 (Web Speech API)
+function speakCongrats(taskName) {
+  if (!soundEnabled) return;
+  if (!("speechSynthesis" in window)) return;
+
+  try {
+    window.speechSynthesis.cancel();
+    const text = taskName ? `恭喜妳！抽中${taskName}！` : "恭喜妳！";
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "zh-TW";
+    // 調高音調與稍微加快語速，呈現活潑可愛的卡通女聲感
+    utter.pitch = 1.45;
+    utter.rate = 1.08;
+    utter.volume = 1.0;
+
+    const voices = window.speechSynthesis.getVoices();
+    const twVoice =
+      voices.find((v) => v.lang === "zh-TW" && /female|hsiao|yating|hanhan|google|mei-jia/i.test(v.name)) ||
+      voices.find((v) => v.lang === "zh-TW" || v.lang === "zh_TW") ||
+      voices.find((v) => v.lang.startsWith("zh"));
+    if (twVoice) {
+      utter.voice = twVoice;
+    }
+
+    window.speechSynthesis.speak(utter);
+  } catch (e) {
+    console.warn("語音播報失敗", e);
+  }
+}
+
+if ("speechSynthesis" in window) {
+  window.speechSynthesis.onvoiceschanged = () => {
+    window.speechSynthesis.getVoices();
+  };
+}
+
 // ===============================
 // 📦 初始化與網址分享參數載入
 // ===============================
@@ -435,9 +471,12 @@ function onSpinComplete(winner) {
   if (cheerSquad) cheerSquad.classList.remove("excited");
 
   playCuteFanfare();
+  setTimeout(() => {
+    speakCongrats(winner.name);
+  }, 350);
   launchConfetti();
 
-  statusBubble.textContent = `🎉 任務出爐！請負責【${winner.icon || "🧹"} ${winner.name}】！加油加油～`;
+  statusBubble.textContent = `🎉 恭喜妳！請負責【${winner.icon || "🧹"} ${winner.name}】！加油加油～`;
 
   winnerNameEl.textContent = `${winner.icon || "🧹"} ${winner.name}`;
   winnerRecommendEl.textContent = `✨ 執行重點：${winner.detail || "認真完成環境清潔並請師長檢查簽名"}`;
@@ -681,6 +720,14 @@ resultModal.addEventListener("click", (e) => {
 });
 
 rerollBonusBtn.addEventListener("click", () => rollBonus(true));
+
+const replayVoiceBtn = document.getElementById("replayVoiceBtn");
+if (replayVoiceBtn) {
+  replayVoiceBtn.addEventListener("click", () => {
+    playCutePop();
+    speakCongrats(currentWinner ? currentWinner.name : "");
+  });
+}
 
 spinAgainBtn.addEventListener("click", () => {
   resultModal.classList.add("hidden");
